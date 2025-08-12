@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Book App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📒 Contact Book</h1>
+
+    <div class="top-bar">
+      <input type="text" id="searchInput" placeholder="Search contacts..." />
+      <button onclick="toggleForm()">+ Add Contact</button>
+    </div>
+
+    <div id="formContainer" class="hidden"><!-- Add this inside <body> and below #formContainer -->
+<div id="editFormContainer" class="hidden">
+  <h2>Edit Contact</h2>
+  <form id="editContactForm">
+    <input type="text" id="editName" placeholder="Full Name" required />
+    <input type="tel" id="editPhone" placeholder="Phone Number" required />
+    <input type="email" id="editEmail" placeholder="Email (optional)" />
+    <input type="text" id="editAddress" placeholder="Address (optional)" />
+    <input type="hidden" id="editIndex" />
+    <button type="submit">Update Contact</button>
+  </form>
+</div>
+      <h2>Add New Contact</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Full Name" required />
+        <input type="tel" id="phone" placeholder="Phone Number" required />
+        <input type="email" id="email" placeholder="Email (optional)" />
+        <input type="text" id="address" placeholder="Address (optional)" />
+        <button type="submit">Save Contact</button>
+      </form>
+    </div>
+
+    <div id="contactList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
